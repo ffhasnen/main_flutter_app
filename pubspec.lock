@@ -70,6 +70,24 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.0.0"
+  flutter_package_a:
+    dependency: "direct main"
+    description:
+      path: "."
+      ref: main
+      resolved-ref: d5b6b8480f94e9e020b5cfa8f809dae32ddbc3e2
+      url: "https://github.com/ffhasnen/flutter_package_a.git"
+    source: git
+    version: "1.0.0+1"
+  flutter_package_b:
+    dependency: "direct main"
+    description:
+      path: "."
+      ref: main
+      resolved-ref: f72e27f0ecee78054eb87beb88b0948a54a8b7e0
+      url: "https://github.com/ffhasnen/flutter_package_b.git"
+    source: git
+    version: "1.0.0+1"
   flutter_test:
     dependency: "direct dev"
     description: flutter
